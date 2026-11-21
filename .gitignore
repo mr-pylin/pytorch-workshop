@@ -172,3 +172,6 @@ assets/checkpoints/
 
 # vscode
 .vscode/
+
+# tensorboard
+runs/
