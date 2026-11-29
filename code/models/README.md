@@ -66,7 +66,7 @@ learning.
 | Architecture | Key Idea |
 | :--- | :--- |
 | [**VGGNet**](./cnn/vggnet.ipynb) | Deep stacks of small convolutional filters |
-| [**GoogLeNet**](./cnn/googlenet.ipynb) | Inception modules for multi-scale feature extraction |
+| [**Inception**](./cnn/inception.ipynb) | Inception modules for multi-scale feature extraction |
 | [**ResNet**](./cnn/resnet.ipynb) | Residual connections for training very deep networks |
 
 #### ⚡ Efficient and Modern
