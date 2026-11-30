@@ -58,7 +58,7 @@ learning.
 
 | Architecture | Key Idea |
 | :--- | :--- |
-| [**LeNet-5**](./cnn/lenet5.ipynb) | Early CNN for handwritten digit recognition |
+| [**LeNet**](./cnn/lenet.ipynb) | Early CNN for handwritten digit recognition |
 | [**AlexNet**](./cnn/alexnet.ipynb) | Landmark deep CNN demonstrating the effectiveness of deep learning for image classification |
 
 #### 🧱 Deeper and Structured
