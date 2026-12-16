@@ -99,7 +99,11 @@ Machine learning (ML) is a subfield of artificial intelligence (AI) that focuses
 
 Instead of explicitly programming every rule required to solve a problem, we provide a learning algorithm with data from which it can obtain a model that captures relevant patterns.
 
-For example, consider an email spam filter. Rather than manually defining every possible characteristic of a spam email, we can train a machine-learning model using examples of spam and legitimate emails. The model learns patterns associated with each category and uses them to classify previously unseen emails.
+**Further consideration: Email spam filter**
+
+Manually writing rules for every possible spam email is difficult because spam varies widely in content, wording, formatting, and intent, and spammers continually change their tactics. Enumerating every characteristic of spam would be impractical and would quickly become outdated.
+
+A machine-learning approach addresses this limitation by training a model on examples of spam and legitimate emails. The model learns patterns associated with each category from the data and uses those patterns to classify previously unseen emails, rather than relying on manually specified rules.
 
 **1. What does it mean for a system to learn from data?**
 
@@ -312,7 +316,12 @@ The suitability of a problem for machine learning and the practical feasibility 
 | Detecting fraudulent financial transactions | Machine learning, potentially combined with rules | Fraudulent behavior can involve complex and changing patterns. |
 | Checking whether an integer is even or odd | Traditional programming | A simple deterministic rule solves the problem exactly. |
 
-An alternative approach may still be useful in some circumstances. For example, a fraud-detection system can combine learned predictions with explicit rules for known prohibited transactions.
+An alternative approach may still be useful in some circumstances:
+
+- **Shopping-cart total:** If prices, discounts, or tax rules change frequently, or if the calculation must be audited for exactness, explicitly programmed rules remain the right choice. Machine learning would add unnecessary complexity and could introduce errors where exact results are required.
+- **Handwritten digits:** If the domain is highly constrained (for example, a fixed form with a known, uniform digit style), a rule-based or template-matching method may be sufficient. Machine learning is still usually preferable when handwriting variation is large.
+- **Fraud detection:** Explicit rules are useful for known prohibited patterns, regulatory constraints, and cases requiring interpretability. A hybrid system can combine learned predictions with rules for known cases.
+- **Even/odd:** Traditional programming is exact and complete. A learned model would be pointless here; the only conceivable use of machine learning would be as an educational exercise.
 
 ---
 
