@@ -271,7 +271,7 @@ $$
 
 For $p \in (0, 1)$, $p(1-p) > 0$, so $H_b''(p) < 0$. This shows $H_b$ is strictly concave, confirming that the maximum at $p = 0.5$ is unique.
 
-Concavity means that the entropy of a mixture is at least the weighted average of the component entropies — $H_b(\lambda p + (1-\lambda)q) \ge \lambda H_b(p) + (1-\lambda) H_b(q)$. In particular, mixing cannot reduce entropy below the weighted average of the component entropies.
+Concavity means that the entropy of a mixture is at least the weighted average of the component entropies - $H_b(\lambda p + (1-\lambda)q) \ge \lambda H_b(p) + (1-\lambda) H_b(q)$. In particular, mixing cannot reduce entropy below the weighted average of the component entropies.
 
 </details>
 
@@ -350,7 +350,7 @@ Step-by-step:
 2. Apply Jensen's inequality to the concave function $\ln$: $\sum_k p_k \ln x_k \le \ln\sum_k p_k x_k$ for any $x_k > 0$ and $\sum_k p_k = 1$.
 3. Set $x_k = 1/p_k$: $\sum_k p_k \ln(1/p_k) \le \ln\sum_k p_k \cdot (1/p_k) = \ln\sum_k 1 = \ln K$.
 
-Equality holds iff all $x_k$ are equal (Jensen equality condition), i.e., $1/p_k$ constant, i.e., $p_k = 1/K$ for all $k$ — the uniform distribution.
+Equality holds iff all $x_k$ are equal (Jensen equality condition), i.e., $1/p_k$ constant, i.e., $p_k = 1/K$ for all $k$ - the uniform distribution.
 
 </details>
 
@@ -496,7 +496,7 @@ $$
 
 **Further consideration:**
 
-Compute $H(X \mid Y)$ analogously and verify $H(X \mid Y) = H(X, Y) - H(Y)$. Compare $H(X \mid Y)$ and $H(Y \mid X)$ — are they equal for this joint distribution? Explain why.
+Compute $H(X \mid Y)$ analogously and verify $H(X \mid Y) = H(X, Y) - H(Y)$. Compare $H(X \mid Y)$ and $H(Y \mid X)$ - are they equal for this joint distribution? Explain why.
 
 <details>
 <summary>Show Solution</summary>
@@ -563,7 +563,7 @@ H(X \mid Y) = H(X, Y) - H(Y)
 = 0.500402. \quad \checkmark
 $$
 
-They are equal here because the joint distribution is symmetric in $X$ and $Y$. In general, $H(X \mid Y) \neq H(Y \mid X)$ — for example, if $Y$ were deterministically derived from $X$, then $H(Y \mid X) = 0$ but $H(X \mid Y) > 0$.
+They are equal here because the joint distribution is symmetric in $X$ and $Y$. In general, $H(X \mid Y) \neq H(Y \mid X)$ - for example, if $Y$ were deterministically derived from $X$, then $H(Y \mid X) = 0$ but $H(X \mid Y) > 0$.
 
 </details>
 
@@ -590,7 +590,7 @@ Using the same joint distribution as in Q4:
 1. Compute each of the four terms $p(x, y) \ln \frac{p(x, y)}{p(x) p(y)}$ explicitly.
 2. Sum the four terms to obtain $I(X; Y)$ directly.
 3. Verify that the result matches $I(X; Y) = H(X) + H(Y) - H(X, Y)$.
-4. Verify that $I(X; Y) = I(Y; X)$ by symmetry of the formula. (You do not need to recompute — argue from the formula.)
+4. Verify that $I(X; Y) = I(Y; X)$ by symmetry of the formula. (You do not need to recompute - argue from the formula.)
 5. Show that $I(X; Y) \ge 0$.
 6. Show that $I(X; Y) = 0$ if and only if $X$ and $Y$ are independent.
 
@@ -601,7 +601,7 @@ Compute the pointwise mutual information (PMI) for each cell: $\text{PMI}(x, y) 
 <details>
 <summary>Show Solution</summary>
 
-**1–2. Direct computation of $I(X; Y)$**
+**1-2. Direct computation of $I(X; Y)$**
 
 Marginals: $P(X=0) = P(X=1) = P(Y=0) = P(Y=1) = 0.5$.
 
@@ -650,7 +650,7 @@ $$
 
 Since KL divergence is always non-negative (proved via Jensen's inequality on the convex function $-\ln$), $I(X; Y) \ge 0$. $\checkmark$
 
-(Individual terms can be negative; it is the *sum* — a KL divergence — that is guaranteed non-negative.)
+(Individual terms can be negative; it is the *sum* - a KL divergence - that is guaranteed non-negative.)
 
 **6. Zero MI iff independence**
 
@@ -784,7 +784,7 @@ Despite $X_3$ having entropy $0.5004$ nats, the chain-rule sum is unchanged. The
 **ID:** `M-04-08`
 **Difficulty:** Intermediate
 
-The Kullback–Leibler (KL) divergence from $P$ to $Q$ is
+The Kullback-Leibler (KL) divergence from $P$ to $Q$ is
 
 $$
 D_{KL}(P \,\|\, Q) = \sum_k P(k) \ln \frac{P(k)}{Q(k)}.
@@ -834,7 +834,7 @@ $$
 
 $D_{KL}(P \,\|\, Q) = 0.5108 \neq 0.3681 = D_{KL}(Q \,\|\, P)$.
 
-KL divergence is **not symmetric**. This means KL is a *divergence*, not a distance — it is directional.
+KL divergence is **not symmetric**. This means KL is a *divergence*, not a distance - it is directional.
 
 **4. Non-negativity**
 
@@ -940,7 +940,7 @@ $$
 
 **4. Comparison**
 
-$0.4431 \neq 0.8069$. KL divergence for Gaussians is asymmetric — as expected.
+$0.4431 \neq 0.8069$. KL divergence for Gaussians is asymmetric - as expected.
 
 **5. Equal variances $\sigma_1 = \sigma_2 = 1$**
 
@@ -1075,7 +1075,7 @@ $$
 D_{KL} = 0.9 \ln 9 + 0.1 \ln(0.1/0.9) = 0.9 \cdot 2.1972 + 0.1 \cdot (-2.1972) = 1.9775 - 0.2197 = 1.7578 \text{ nats}.
 $$
 
-Comparing: $D_{KL}(0.3 \,\|\, 0.5) = 0.0823$ and $D_{KL}(0.9 \,\|\, 0.1) = 1.7578$. The latter is much larger — the distributions $B(0.9)$ and $B(0.1)$ are far apart, while $B(0.3)$ and $B(0.5)$ are relatively close.
+Comparing: $D_{KL}(0.3 \,\|\, 0.5) = 0.0823$ and $D_{KL}(0.9 \,\|\, 0.1) = 1.7578$. The latter is much larger - the distributions $B(0.9)$ and $B(0.1)$ are far apart, while $B(0.3)$ and $B(0.5)$ are relatively close.
 
 **Further consideration: asymmetry**
 
@@ -1189,7 +1189,7 @@ Cross-entropy $H(p, q) = H(p) + D_{KL}(p \,\|\, q)$. Since the target $p$ is fix
 
 - It is directly computable from samples (only needs $-\ln q_{y}$ for the true label).
 - It does not require computing $\ln p$ (which is problematic when $p$ has zeros).
-- It is the negative log-likelihood — a natural training objective derived from maximum likelihood.
+- It is the negative log-likelihood - a natural training objective derived from maximum likelihood.
 
 **6. One-hot target $p = (0, 0, 1)$**
 
@@ -1201,7 +1201,7 @@ $$
 H(p) = -1 \ln 1 = 0.
 $$
 
-The cross-entropy equals $-\ln q_3$, where $q_3$ is the probability assigned to the correct class. This is exactly the negative log-likelihood — the standard softmax cross-entropy loss for a one-hot target.
+The cross-entropy equals $-\ln q_3$, where $q_3$ is the probability assigned to the correct class. This is exactly the negative log-likelihood - the standard softmax cross-entropy loss for a one-hot target.
 
 **Further consideration**
 
@@ -1283,7 +1283,7 @@ $$
 0.090 + 0.245 - 0.335 = 0.000. \quad \checkmark
 $$
 
-The sum of gradient components is zero. This means that if all logits are increased by the same constant $c$ (i.e., $\mathbf{z} \to \mathbf{z} + c\mathbf{1}$), the first-order change in the loss is $\nabla_\mathbf{z}L \cdot c\mathbf{1} = c \cdot 0 = 0$ — consistent with softmax's invariance to additive shifts.
+The sum of gradient components is zero. This means that if all logits are increased by the same constant $c$ (i.e., $\mathbf{z} \to \mathbf{z} + c\mathbf{1}$), the first-order change in the loss is $\nabla_\mathbf{z}L \cdot c\mathbf{1} = c \cdot 0 = 0$ - consistent with softmax's invariance to additive shifts.
 
 **7. Second target $\mathbf{y} = (0, 1, 0)$, same logits**
 
@@ -1314,7 +1314,7 @@ $$
 $$
 
 - **$\tau \to \infty$:** $\mathbf{z}/\tau \to \mathbf{0}$, so $\mathbf{p} \to \mathbf{1}/K$ (uniform). Gradient: $\frac{1}{\tau}(\mathbf{1}/K - \mathbf{y}) \to \mathbf{0}$. The softmax is flat, and the gradient vanishes.
-- **$\tau \to 0$:** $\mathbf{p}$ approaches a one-hot vector concentrated on the largest logit. If the target $\mathbf{y}$ does **not** match that largest-logit class, then $\mathbf{p}-\mathbf{y}$ tends to a nonzero vector, so $\frac{1}{\tau}(\mathbf{p}-\mathbf{y})$ diverges in magnitude — the gradient blows up. If $\mathbf{y}$ **does** match the largest-logit class, then $\mathbf{p}-\mathbf{y}\to 0$ exponentially and the gradient tends to $0$. In general, small $\tau$ makes the softmax sharp and can cause numerical instability for incorrect targets.
+- **$\tau \to 0$:** $\mathbf{p}$ approaches a one-hot vector concentrated on the largest logit. If the target $\mathbf{y}$ does **not** match that largest-logit class, then $\mathbf{p}-\mathbf{y}$ tends to a nonzero vector, so $\frac{1}{\tau}(\mathbf{p}-\mathbf{y})$ diverges in magnitude - the gradient blows up. If $\mathbf{y}$ **does** match the largest-logit class, then $\mathbf{p}-\mathbf{y}\to 0$ exponentially and the gradient tends to $0$. In general, small $\tau$ makes the softmax sharp and can cause numerical instability for incorrect targets.
 
 Interpretation: high temperature → uniform predictions → tiny gradients; low temperature → sharp predictions → gradients can become very large for misclassified targets.
 
@@ -1350,7 +1350,7 @@ for any distributions $p,q$ over the same finite support. (This is the "cross-en
 
 **Further consideration:**
 
-Now use Jensen's inequality on $f(x) = \ln x$ (concave) to prove the AM–GM inequality and to prove that the arithmetic mean of any distribution's probabilities is at least the geometric mean: $(1/K)\sum_k p_k \ge \left(\prod_k p_k\right)^{1/K}$.
+Now use Jensen's inequality on $f(x) = \ln x$ (concave) to prove the AM-GM inequality and to prove that the arithmetic mean of any distribution's probabilities is at least the geometric mean: $(1/K)\sum_k p_k \ge \left(\prod_k p_k\right)^{1/K}$.
 
 <details>
 <summary>Show Solution</summary>
@@ -1407,7 +1407,7 @@ $$
 H(p, q) = -\sum_k p_k \ln q_k = -\sum_k p_k \ln p_k - \sum_k p_k \ln\frac{q_k}{p_k} = H(p) + D_{KL}(p \,\|\, q) \ge H(p).
 $$
 
-**Further consideration: AM–GM via Jensen**
+**Further consideration: AM-GM via Jensen**
 
 Jensen on $\ln$ (concave):
 
@@ -1421,7 +1421,7 @@ $$
 \frac{1}{K}\sum_k p_k \ge \exp\left(\frac{1}{K}\sum_k \ln p_k\right) = \left(\prod_k p_k\right)^{1/K}.
 $$
 
-This is AM–GM: the arithmetic mean dominates the geometric mean.
+This is AM-GM: the arithmetic mean dominates the geometric mean.
 
 </details>
 
@@ -1551,7 +1551,7 @@ I(X; Z) \approx 0.2218
 0.3681 \approx I(X; Y). \quad \checkmark
 $$
 
-The DPI holds, and the inequality is strict — each noisy channel reduces the information about $X$.
+The DPI holds, and the inequality is strict - each noisy channel reduces the information about $X$.
 
 **Further consideration: noise-free second stage**
 
@@ -1561,7 +1561,7 @@ If $Z = Y$ with probability $1$:
 - $H(Z) = H(Y) = 0.6931$.
 - $I(X; Z) = 0.6931 - 0.3251 = 0.3680 = I(X; Y)$.
 
-This shows that the equality in DPI holds when the second transformation is **deterministic** — a bijection or function that preserves all information. Any further noise strictly reduces information.
+This shows that the equality in DPI holds when the second transformation is **deterministic** - a bijection or function that preserves all information. Any further noise strictly reduces information.
 
 </details>
 
@@ -1569,17 +1569,17 @@ This shows that the equality in DPI holds when the second transformation is **de
 
 ## References and Further Reading
 
-1. **Elements of Information Theory** — Thomas M. Cover and Joy A. Thomas:
+1. **Elements of Information Theory** - Thomas M. Cover and Joy A. Thomas:
    <https://onlinelibrary.wiley.com/doi/book/10.1002/047174882X>
 
-2. **Information Theory, Inference, and Learning Algorithms** — David J. C. MacKay:
+2. **Information Theory, Inference, and Learning Algorithms** - David J. C. MacKay:
    <https://www.inference.org.uk/itila/>
 
-3. **Pattern Recognition and Machine Learning** — Christopher Bishop:
+3. **Pattern Recognition and Machine Learning** - Christopher Bishop:
    <https://www.microsoft.com/en-us/research/publication/pattern-recognition-machine-learning/>
 
-4. **Deep Learning** — Ian Goodfellow, Yoshua Bengio, and Aaron Courville:
+4. **Deep Learning** - Ian Goodfellow, Yoshua Bengio, and Aaron Courville:
    <https://www.deeplearningbook.org/>
 
-5. **Mathematics for Machine Learning** — Marc Peter Deisenroth, A. Aldo Faisal, and Cheng Soon Ong:
+5. **Mathematics for Machine Learning** - Marc Peter Deisenroth, A. Aldo Faisal, and Cheng Soon Ong:
    <https://mml-book.github.io/>

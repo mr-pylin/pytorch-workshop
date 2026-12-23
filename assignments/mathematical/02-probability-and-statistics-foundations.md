@@ -40,7 +40,7 @@ After completing this assignment, you should be able to:
 
 - Familiarity with summation notation, products, and basic calculus (derivatives of $\log$, exponentials).
 - Familiarity with the standard Gaussian CDF $\Phi$ and exponential functions.
-- Basic linear algebra (vectors, matrices, transposes) — see [01-linear-algebra-foundations.md](./01-linear-algebra-foundations.md).
+- Basic linear algebra (vectors, matrices, transposes) - see [01-linear-algebra-foundations.md](./01-linear-algebra-foundations.md).
 
 ## Table of Contents
 
@@ -67,7 +67,7 @@ After completing this assignment, you should be able to:
   - [Section 5: Gaussian Distributions](#section-5-gaussian-distributions)
     - [Q11. Linear Transformations of Gaussian Random Variables](#q11-linear-transformations-of-gaussian-random-variables)
     - [Q12. Marginal and Conditional Gaussian](#q12-marginal-and-conditional-gaussian)
-  - [Section 6: Estimation — MLE and MAP](#section-6-estimation--mle-and-map)
+  - [Section 6: Estimation - MLE and MAP](#section-6-estimation---mle-and-map)
     - [Q13. Maximum Likelihood for Bernoulli](#q13-maximum-likelihood-for-bernoulli)
     - [Q14. Maximum Likelihood for Gaussian and MAP with a Prior](#q14-maximum-likelihood-for-gaussian-and-map-with-a-prior)
   - [Section 7: Inequalities and Limit Theorems](#section-7-inequalities-and-limit-theorems)
@@ -591,7 +591,7 @@ $$
 P(D \mid +) = \frac{0.095}{0.185} \approx 0.5135.
 $$
 
-The posterior jumps from $\approx 8.76\%$ to $\approx 51.35\%$ when the prior prevalence goes from $1\%$ to $10\%$. This illustrates how strongly the posterior depends on the prior — a central theme of Bayesian reasoning.
+The posterior jumps from $\approx 8.76\%$ to $\approx 51.35\%$ when the prior prevalence goes from $1\%$ to $10\%$. This illustrates how strongly the posterior depends on the prior - a central theme of Bayesian reasoning.
 
 </details>
 
@@ -1001,7 +1001,7 @@ Since $0.1 \ne 0.04$, $X$ and $Y$ are **not independent**.
 
 Despite the small correlation ($\rho \approx 0.153$), $X$ and $Y$ are not independent. To see this, check $(X = 0, Y = 0)$: $P(X = 0, Y = 0) = 0.1 \ne 0.04 = P(X = 0)P(Y = 0)$.
 
-More dramatically, consider $(X = 0, Y = 2)$: $P(X = 0, Y = 2) = 0.0$, but $P(X = 0) P(Y = 2) = 0.2 \cdot 0.4 = 0.08$. A zero-joint probability versus a positive product — a stark violation of independence. This confirms the general lesson: **zero correlation is necessary but not sufficient for independence**. Correlation only captures linear dependence; non-linear dependencies can exist with zero correlation.
+More dramatically, consider $(X = 0, Y = 2)$: $P(X = 0, Y = 2) = 0.0$, but $P(X = 0) P(Y = 2) = 0.2 \cdot 0.4 = 0.08$. A zero-joint probability versus a positive product - a stark violation of independence. This confirms the general lesson: **zero correlation is necessary but not sufficient for independence**. Correlation only captures linear dependence; non-linear dependencies can exist with zero correlation.
 
 </details>
 
@@ -1293,7 +1293,7 @@ These differ because the denominators are the marginal variances $\Sigma_{22}=4$
 
 ---
 
-## Section 6: Estimation — MLE and MAP
+## Section 6: Estimation - MLE and MAP
 
 ### Q13. Maximum Likelihood for Bernoulli
 
@@ -1372,7 +1372,7 @@ $$
 \hat{p}_{\text{MAP}} = \frac{\alpha + k - 1}{\alpha + \beta + n - 2}.
 $$
 
-For $k = 0$ and $\alpha = \beta = 1$ (uniform prior), this gives $\hat{p} = 0 / (n) = 0$ — still zero. But for $\alpha, \beta > 1$ (e.g., $\alpha = \beta = 2$), the estimate is positive even with zero observations. This smooths out the zero-count problem. The MAP with an informative prior avoids the degenerate zero probability of MLE.
+For $k = 0$ and $\alpha = \beta = 1$ (uniform prior), this gives $\hat{p} = 0 / (n) = 0$ - still zero. But for $\alpha, \beta > 1$ (e.g., $\alpha = \beta = 2$), the estimate is positive even with zero observations. This smooths out the zero-count problem. The MAP with an informative prior avoids the degenerate zero probability of MLE.
 
 </details>
 
@@ -1434,7 +1434,7 @@ $$
 
 **4. Sample mean**
 
-The MLE is the sample mean — a result consistent with the general pattern that the MLE for a location parameter is the empirical average.
+The MLE is the sample mean - a result consistent with the general pattern that the MLE for a location parameter is the empirical average.
 
 **5. $\hat{\mu}$ for data $\{1, 2, 4, 5\}$**
 
@@ -1508,7 +1508,7 @@ As $n \to \infty$ (with $\sigma^2, \tau^2$ fixed):
 $$
 \frac{n \tau^2}{n \tau^2 + \sigma^2} = \frac{\tau^2}{\tau^2 + \sigma^2/n} \to \frac{\tau^2}{\tau^2 + 0} = 1.
 $$
-So $\hat{\mu}_{\text{MAP}} \to \bar{x} = \hat{\mu}_{\text{MLE}}$. As data grows, the likelihood dominates the prior — a familiar statistical property.
+So $\hat{\mu}_{\text{MAP}} \to \bar{x} = \hat{\mu}_{\text{MLE}}$. As data grows, the likelihood dominates the prior - a familiar statistical property.
 
 As $n \to 0$:
 $$
@@ -1641,17 +1641,17 @@ Averaging reduces noise because the averaging by $1/n$ shrinks the variance by $
 
 ## References and Further Reading
 
-1. **Mathematics for Machine Learning** — Deisenroth, Faisal, and Ong:  
+1. **Mathematics for Machine Learning** - Deisenroth, Faisal, and Ong:  
    <https://mml-book.github.io/>
 
-2. **Introduction to Probability** — Bertsekas and Tsitsiklis:  
+2. **Introduction to Probability** - Bertsekas and Tsitsiklis:  
    <https://www.probabilitycourse.com/>
 
-3. **Pattern Recognition and Machine Learning** — Christopher Bishop:  
+3. **Pattern Recognition and Machine Learning** - Christopher Bishop:  
    <https://www.microsoft.com/en-us/research/publication/pattern-recognition-machine-learning/>
 
-4. **Deep Learning** — Goodfellow, Bengio, and Courville:  
+4. **Deep Learning** - Goodfellow, Bengio, and Courville:  
    <https://www.deeplearningbook.org/>
 
-5. **The Matrix Calculus You Need For Deep Learning** — Terence Parr and Jeremy Howard:  
+5. **The Matrix Calculus You Need For Deep Learning** - Terence Parr and Jeremy Howard:  
    <https://explained.ai/matrix-calculus/>

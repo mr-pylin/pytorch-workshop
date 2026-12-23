@@ -343,7 +343,7 @@ $$
 D_{\mathbf{u}^*} f = \nabla f \cdot \frac{\nabla f}{\|\nabla f\|} = \frac{\|\nabla f\|^2}{\|\nabla f\|} = \|\nabla f\|.
 $$
 
-So the directional derivative in the direction of the gradient equals the magnitude of the gradient. This is the maximal possible directional derivative over all unit directions (Cauchy–Schwarz inequality), confirming that the gradient points in the direction of steepest ascent.
+So the directional derivative in the direction of the gradient equals the magnitude of the gradient. This is the maximal possible directional derivative over all unit directions (Cauchy-Schwarz inequality), confirming that the gradient points in the direction of steepest ascent.
 
 For this example: $\|\nabla f\| = \sqrt{5^2 + 4^2 + 13^2} = \sqrt{25 + 16 + 169} = \sqrt{210} \approx 14.49$.
 
@@ -667,7 +667,7 @@ Row 1: $0.0819 - 0.0220 - 0.0599 = 0.0000$. $\checkmark$
 Row 2: $-0.0220 + 0.1848 - 0.1628 = 0.0000$. $\checkmark$
 Row 3: $-0.0599 - 0.1628 + 0.2227 = 0.0000$. $\checkmark$
 
-Each row sums to zero. This implies that if all logits are shifted by the same constant $c$, the softmax outputs do not change to first order — consistent with the invariance of softmax to additive shifts.
+Each row sums to zero. This implies that if all logits are shifted by the same constant $c$, the softmax outputs do not change to first order - consistent with the invariance of softmax to additive shifts.
 
 **Further consideration: PSD and the eigenvalue zero**
 
@@ -681,7 +681,7 @@ $$
 \left(\sum_i \sigma_i v_i\right)^2 \le \sum_i \sigma_i v_i^2.
 $$
 
-So $\mathbf{v}^\top J_\sigma \mathbf{v} \ge 0$ — $J_\sigma$ is PSD.
+So $\mathbf{v}^\top J_\sigma \mathbf{v} \ge 0$ - $J_\sigma$ is PSD.
 
 Consider $\mathbf{v} = \mathbf{1}$: $\sum_i \sigma_i \cdot 1^2 = \sum_i \sigma_i = 1$; $\left(\sum_i \sigma_i \cdot 1\right)^2 = 1$. So $\mathbf{1}^\top J_\sigma \mathbf{1} = 1 - 1 = 0$. Thus $\mathbf{1}$ is an eigenvector with eigenvalue $0$.
 
@@ -886,7 +886,7 @@ $$
 \Rightarrow x_1 + x_2 + 1 = 0 \quad \text{and} \quad x_1 + x_2 + 1 = 0.
 $$
 
-These are the same equation. Solution set: $\{(x_1, x_2) : x_1 + x_2 = -1\}$ — a line in $\mathbb{R}^2$. Every point on this line has $f(\mathbf{x})$ equal to the minimum value. So the minimizer is **not unique** — the PSD condition means the loss has a flat (zero-curvature) direction, giving infinitely many minimizers.
+These are the same equation. Solution set: $\{(x_1, x_2) : x_1 + x_2 = -1\}$ - a line in $\mathbb{R}^2$. Every point on this line has $f(\mathbf{x})$ equal to the minimum value. So the minimizer is **not unique** - the PSD condition means the loss has a flat (zero-curvature) direction, giving infinitely many minimizers.
 
 </details>
 
@@ -1073,7 +1073,7 @@ $$
 $$
 
 - $\tau \to \infty$: $\mathbf{z}/\tau \to \mathbf{0}$, so $\mathbf{p} \to \mathbf{1}/K$ (uniform). The gradient shrinks toward $(\mathbf{1}/K - \mathbf{y})/\tau \to \mathbf{0}$. The softmax becomes nearly uniform, and the loss becomes insensitive to individual logits.
-- $\tau \to 0$: the softmax becomes nearly one-hot (sharp), and the gradient is scaled by $1/\tau$ — potentially huge. Learning becomes unstable.
+- $\tau \to 0$: the softmax becomes nearly one-hot (sharp), and the gradient is scaled by $1/\tau$ - potentially huge. Learning becomes unstable.
 
 These limits show that temperature controls the "sharpness" of softmax: high temperature → uniform, low temperature → peaked.
 
@@ -1197,13 +1197,13 @@ $L = \frac{1}{2}\|\mathbf{h} - \mathbf{y}\|^2 = \frac{1}{2}\|(0, 0) - (1, 1)\|^2
 
 $\partial L/\partial \mathbf{h} = \mathbf{h} - \mathbf{y} = (-1, -1)$.
 
-$\partial \mathbf{h}/\partial \mathbf{z} = \text{diag}(\mathbb{1}[\mathbf{z} > 0]) = \text{diag}(0, 0)$ — both ReLU units are inactive.
+$\partial \mathbf{h}/\partial \mathbf{z} = \text{diag}(\mathbb{1}[\mathbf{z} > 0]) = \text{diag}(0, 0)$ - both ReLU units are inactive.
 
 $\nabla_\mathbf{z} L = \partial \mathbf{h}/\partial \mathbf{z} \cdot \nabla_\mathbf{h} L = (0, 0)$.
 
 Therefore $\partial L/\partial W = (0, 0)^\top \mathbf{x}^\top = \mathbf{0}$ (shape $2 \times 2$), $\partial L/\partial \mathbf{b} = \mathbf{0}$, $\partial L/\partial \mathbf{x} = W^\top \mathbf{0} = \mathbf{0}$.
 
-**Interpretation:** the ReLU units are inactive for this input, so the gradient signal is blocked. No learning happens for this example — the "dying ReLU" phenomenon in action. In a real training loop, this could cause the weights to remain stuck if the unit never activates for any input.
+**Interpretation:** the ReLU units are inactive for this input, so the gradient signal is blocked. No learning happens for this example - the "dying ReLU" phenomenon in action. In a real training loop, this could cause the weights to remain stuck if the unit never activates for any input.
 
 </details>
 
@@ -1519,7 +1519,7 @@ $$
 f(x, y) \approx 0 + 0 + \frac{1}{2}(x, y)\begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix}\begin{pmatrix} x \\ y \end{pmatrix} = \frac{1}{2}(2x^2 + 2xy + 2y^2) = x^2 + xy + y^2.
 $$
 
-This is exact — the function is itself a quadratic, so the second-order Taylor approximation is the function itself.
+This is exact - the function is itself a quadratic, so the second-order Taylor approximation is the function itself.
 
 **Further consideration: $f(x) = \log(1 + x)$**
 
@@ -1602,7 +1602,7 @@ $$
 w^* = 0 - \frac{1}{2}(-4) = 2.
 $$
 
-The Newton step reaches the exact minimum in one step — because the loss is quadratic, the Taylor approximation is exact.
+The Newton step reaches the exact minimum in one step - because the loss is quadratic, the Taylor approximation is exact.
 
 **5. Gradient descent, $\eta = 0.1$, two steps**
 
@@ -1647,17 +1647,17 @@ $$
 
 ## References and Further Reading
 
-1. **The Matrix Calculus You Need For Deep Learning** — Terence Parr and Jeremy Howard:  
+1. **The Matrix Calculus You Need For Deep Learning** - Terence Parr and Jeremy Howard:  
    <https://explained.ai/matrix-calculus/>
 
-2. **Mathematics for Machine Learning** — Deisenroth, Faisal, and Ong:  
+2. **Mathematics for Machine Learning** - Deisenroth, Faisal, and Ong:  
    <https://mml-book.github.io/>
 
-3. **Deep Learning** — Goodfellow, Bengio, and Courville:  
+3. **Deep Learning** - Goodfellow, Bengio, and Courville:  
    <https://www.deeplearningbook.org/>
 
-4. **Calculus: Early Transcendentals** — James Stewart:  
+4. **Calculus: Early Transcendentals** - James Stewart:  
    <https://www.stewartcalculus.com/>
 
-5. **Convex Optimization** — Boyd and Vandenberghe:  
+5. **Convex Optimization** - Boyd and Vandenberghe:  
    <https://web.stanford.edu/~boyd/cvxbook/>

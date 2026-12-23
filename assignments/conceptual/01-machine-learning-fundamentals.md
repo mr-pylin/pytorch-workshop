@@ -219,8 +219,8 @@ In machine learning, the learning algorithm uses training data to obtain a model
 
 **Examples**
 
-- **Traditional programming — Tax calculation:** Given an income amount and predefined tax rules, a program calculates the applicable tax. The rules are explicitly specified and do not generally need to be learned from examples.
-- **Machine learning — Image classification:** Given labeled images of cats and dogs, a model learns visual patterns that help distinguish between the two categories.
+- **Traditional programming - Tax calculation:** Given an income amount and predefined tax rules, a program calculates the applicable tax. The rules are explicitly specified and do not generally need to be learned from examples.
+- **Machine learning - Image classification:** Given labeled images of cats and dogs, a model learns visual patterns that help distinguish between the two categories.
 
 The distinction is not absolute. Real-world systems often combine both approaches. For example, a fraud-detection system might use a machine-learning model to estimate the probability of fraud and explicitly programmed rules to enforce business constraints.
 
@@ -1258,7 +1258,7 @@ Interpolation and extrapolation describe predictions made inside or outside the 
 
 **1. Predicting a house price for an area of 120 m²**
 
-This is interpolation because 120 m² is within the training range of 50–200 m².
+This is interpolation because 120 m² is within the training range of 50-200 m².
 
 **2. Predicting a house price for an area of 300 m²**
 
@@ -1757,7 +1757,7 @@ A digital image can be represented as a collection of pixel values.
 
 For a color image, each pixel typically contains red, green, and blue channel values.
 
-These values are often represented as integers in the range 0–255 or normalized floating-point values.
+These values are often represented as integers in the range 0-255 or normalized floating-point values.
 
 **2. What do the dimensions of a color image tensor represent?**
 

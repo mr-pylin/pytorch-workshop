@@ -55,7 +55,7 @@ After completing this assignment, you should be able to:
   - [Section 2: Matrix Operations](#section-2-matrix-operations)
     - [Q4. Matrix Multiplication](#q4-matrix-multiplication)
     - [Q5. Transpose and Trace Identities](#q5-transpose-and-trace-identities)
-    - [Q6. Matrix–Vector Product Interpretations](#q6-matrixvector-product-interpretations)
+    - [Q6. Matrix-Vector Product Interpretations](#q6-matrix-vector-product-interpretations)
   - [Section 3: Rank, Inverses, and Linear Systems](#section-3-rank-inverses-and-linear-systems)
     - [Q7. Rank and Row Reduction](#q7-rank-and-row-reduction)
     - [Q8. Matrix Inverses](#q8-matrix-inverses)
@@ -202,7 +202,7 @@ Given the vectors $\mathbf{u} = (1, 2, 2)$ and $\mathbf{v} = (2, -1, 2)$:
 
 **Further consideration:**
 
-In high-dimensional embedding spaces, the cosine similarity between two random vectors tends to be near zero. Compute $\cos(\mathbf{a}, \mathbf{b})$ and $\cos(\mathbf{a}, \mathbf{c})$ above; are these the *same* value? Then briefly explain (in 2–3 sentences) why vectors whose coordinates are all positive tend to have *high* cosine similarity with each other, even when their dot product is small.
+In high-dimensional embedding spaces, the cosine similarity between two random vectors tends to be near zero. Compute $\cos(\mathbf{a}, \mathbf{b})$ and $\cos(\mathbf{a}, \mathbf{c})$ above; are these the *same* value? Then briefly explain (in 2-3 sentences) why vectors whose coordinates are all positive tend to have *high* cosine similarity with each other, even when their dot product is small.
 
 <details>
 <summary>Show solution</summary>
@@ -582,7 +582,7 @@ All three cyclic permutations give trace $175$.
 
 ---
 
-### Q6. Matrix–Vector Product Interpretations
+### Q6. Matrix-Vector Product Interpretations
 
 **ID:** `M-01-06`  
 **Difficulty:** Intermediate
@@ -597,7 +597,7 @@ $$
 2. Compute $A\mathbf{x}$ as a *linear combination of the columns of $A$* with coefficients from $\mathbf{x}$. That is, write $A\mathbf{x} = x_1 \mathbf{a}_1 + x_2 \mathbf{a}_2 + x_3 \mathbf{a}_3$, where $\mathbf{a}_j$ is the $j$-th column of $A$.
 3. Verify the two results match.
 4. Now compute $\mathbf{y}^\top A$ where $\mathbf{y} = (1, -1)^\top$. Express the result as a linear combination of the *rows* of $A$ with coefficients from $\mathbf{y}$.
-5. Explain, in one sentence, how the column-interpretation and the row-interpretation of matrix–vector multiplication differ.
+5. Explain, in one sentence, how the column-interpretation and the row-interpretation of matrix-vector multiplication differ.
 
 **Further consideration:**
 
@@ -645,8 +645,8 @@ $$
 
 **5. Column- vs. row-interpretation**
 
-- **Column interpretation:** $A\mathbf{x}$ is a linear combination of the columns of $A$, with coefficients from $\mathbf{x}$ — that is, the output lives in the column space of $A$.
-- **Row interpretation:** $\mathbf{y}^\top A$ is a linear combination of the rows of $A$, with coefficients from $\mathbf{y}$ — that is, the output lives in the row space of $A$.
+- **Column interpretation:** $A\mathbf{x}$ is a linear combination of the columns of $A$, with coefficients from $\mathbf{x}$ - that is, the output lives in the column space of $A$.
+- **Row interpretation:** $\mathbf{y}^\top A$ is a linear combination of the rows of $A$, with coefficients from $\mathbf{y}$ - that is, the output lives in the row space of $A$.
 
 These are dual descriptions of the same product.
 
@@ -1192,7 +1192,7 @@ $$
 
 **Further consideration:**
 
-The Moore–Penrose pseudoinverse $A^+$ of $A$ is defined as $A^+ = V\Sigma^+ U^\top$, where $\Sigma^+$ is the pseudoinverse of $\Sigma$ (reciprocals of the nonzero singular values, zeros preserved). Compute $A^+$ for the matrix above and verify $AA^+A = A$.
+The Moore-Penrose pseudoinverse $A^+$ of $A$ is defined as $A^+ = V\Sigma^+ U^\top$, where $\Sigma^+$ is the pseudoinverse of $\Sigma$ (reciprocals of the nonzero singular values, zeros preserved). Compute $A^+$ for the matrix above and verify $AA^+A = A$.
 
 <details>
 <summary>Show solution</summary>
@@ -1326,7 +1326,7 @@ $$
 
 **Further consideration:**
 
-Now consider the matrix $B = \begin{pmatrix} 3 & 4 \\ 0 & 0 \end{pmatrix}$ — a rank-$1$ matrix. Compute $\|B\|_F$, $\|B\|_2$, and $\|B\|_*$, and discuss why for a rank-$1$ matrix all three norms coincide (up to the relationship between them).
+Now consider the matrix $B = \begin{pmatrix} 3 & 4 \\ 0 & 0 \end{pmatrix}$ - a rank-$1$ matrix. Compute $\|B\|_F$, $\|B\|_2$, and $\|B\|_*$, and discuss why for a rank-$1$ matrix all three norms coincide (up to the relationship between them).
 
 <details>
 <summary>Show solution</summary>
@@ -1359,9 +1359,9 @@ $\operatorname{rank}(A) = 2$, so $r = 2$.
 
 **5. Interpretation**
 
-- **Frobenius norm** $\|A\|_F$: the $\ell_2$ norm of the vectorized matrix — the total magnitude of all entries.
-- **Spectral norm** $\|A\|_2$: the largest singular value — the maximum amplification the linear map $A$ applies to any unit vector.
-- **Nuclear norm** $\|A\|_*$: the sum of all singular values — a convex surrogate for rank, used in low-rank regularization.
+- **Frobenius norm** $\|A\|_F$: the $\ell_2$ norm of the vectorized matrix - the total magnitude of all entries.
+- **Spectral norm** $\|A\|_2$: the largest singular value - the maximum amplification the linear map $A$ applies to any unit vector.
+- **Nuclear norm** $\|A\|_*$: the sum of all singular values - a convex surrogate for rank, used in low-rank regularization.
 
 **Further consideration: $B = \begin{pmatrix} 3 & 4 \\ 0 & 0 \end{pmatrix}$**
 
@@ -1449,7 +1449,7 @@ $$N=\frac{-1}{\ln(0.99)}\approx 99.5\approx 100,$$
 and for a factor of $10^{-20}$ it is
 $$N=\frac{\ln(10^{-20})}{\ln(0.99)}\approx 4582\approx 4600.$$
 
-Compare to $H_{\text{well}}$, where the slow direction decays by $50\%$ per step — a factor of $e^{-1}$ in about $1.44$ steps, and $10^{-20}$ in about $66$ steps. The ill-conditioned case is roughly $70\times$ slower in the slow direction.
+Compare to $H_{\text{well}}$, where the slow direction decays by $50\%$ per step - a factor of $e^{-1}$ in about $1.44$ steps, and $10^{-20}$ in about $66$ steps. The ill-conditioned case is roughly $70\times$ slower in the slow direction.
 
 **6. Why ill-conditioning makes gradient descent slow**
 
@@ -1467,7 +1467,7 @@ $$
 N \approx \frac{1}{2/\kappa} = \frac{\kappa}{2}.
 $$
 
-So the number of iterations grows *linearly* with the condition number $\kappa$. For $\kappa = 2$, about $1$ iteration; for $\kappa = 100$, about $50$ iterations; for $\kappa = 10^6$ (common in poorly-conditioned neural-network loss landscapes), about $5 \times 10^5$ iterations — hopelessly slow. This is why preconditioning, momentum, and adaptive optimizers (which rescale per-parameter updates to reduce effective conditioning) are essential in deep learning.
+So the number of iterations grows *linearly* with the condition number $\kappa$. For $\kappa = 2$, about $1$ iteration; for $\kappa = 100$, about $50$ iterations; for $\kappa = 10^6$ (common in poorly-conditioned neural-network loss landscapes), about $5 \times 10^5$ iterations - hopelessly slow. This is why preconditioning, momentum, and adaptive optimizers (which rescale per-parameter updates to reduce effective conditioning) are essential in deep learning.
 
 </details>
 
@@ -1475,17 +1475,17 @@ So the number of iterations grows *linearly* with the condition number $\kappa$.
 
 ## References and Further Reading
 
-1. **Mathematics for Machine Learning** — Deisenroth, Faisal, and Ong:  
+1. **Mathematics for Machine Learning** - Deisenroth, Faisal, and Ong:  
    <https://mml-book.github.io/>
 
-2. **Linear Algebra Done Right** — Sheldon Axler:  
+2. **Linear Algebra Done Right** - Sheldon Axler:  
    <https://linear.axler.net/>
 
-3. **Introduction to Linear Algebra** — Gilbert Strang:  
+3. **Introduction to Linear Algebra** - Gilbert Strang:  
    <https://math.mit.edu/~gs/linearalgebra/>
 
-4. **The Matrix Calculus You Need For Deep Learning** — Terence Parr and Jeremy Howard:  
+4. **The Matrix Calculus You Need For Deep Learning** - Terence Parr and Jeremy Howard:  
    <https://explained.ai/matrix-calculus/>
 
-5. **Deep Learning** — Goodfellow, Bengio, and Courville:  
+5. **Deep Learning** - Goodfellow, Bengio, and Courville:  
    <https://www.deeplearningbook.org/>
