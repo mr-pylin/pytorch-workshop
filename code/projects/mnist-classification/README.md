@@ -1,7 +1,7 @@
 # 🔢 Digit Classification using MNIST Dataset
 
 - This project demonstrates the classification of **handwritten digits** using the **MNIST** dataset.
-- The objective of the project is to apply machine learning techniques to classify digits (0–9) based on their image features.
+- The objective of the project is to apply machine learning techniques to classify digits (0-9) based on their image features.
 
 ## 📥 Dataset
 

@@ -106,7 +106,7 @@ learning.
 | Architecture | Key Idea |
 | :--- | :--- |
 | **Seq2Seq** | Encoder-decoder architecture for sequence transformation |
-| **Encoder–Decoder LSTM** | Seq2Seq architecture based on LSTM networks |
+| **Encoder-Decoder LSTM** | Seq2Seq architecture based on LSTM networks |
 
 ### ⚡ Transformer Architectures
 
