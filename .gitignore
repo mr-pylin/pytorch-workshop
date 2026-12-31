@@ -164,10 +164,11 @@ cython_debug/
 # -------------------- Custom Rules -------------------- #
 
 # dataset folders
+data/
 dataset/
 datasets/
 
-# temporary files
+# checkpoints
 checkpoints/
 
 # vscode
@@ -175,3 +176,6 @@ checkpoints/
 
 # tensorboard
 runs/
+
+# temporary
+.temp
