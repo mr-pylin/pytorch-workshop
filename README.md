@@ -45,6 +45,7 @@ A collection of concepts and tools utilized in the main notebooks for training m
 - [**Model Creation**](./code/utils/model-creation.ipynb)
 - [**Normalization Techniques**](./code/utils/normalization.ipynb)
 - [**Optimizers**](./code/utils/optimizer.ipynb)
+- [**TensorBoard**](./code/utils/tensorboard.ipynb)
 - [**Vision Transforms**](./code/utils/vision-transform.ipynb)
 - [**Word Embeddings**](./code/utils/word-embedding.ipynb)
 
