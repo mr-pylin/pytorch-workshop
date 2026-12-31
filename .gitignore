@@ -168,7 +168,7 @@ dataset/
 datasets/
 
 # temporary files
-assets/checkpoints/
+checkpoints/
 
 # vscode
 .vscode/
